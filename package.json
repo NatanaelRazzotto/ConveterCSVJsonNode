@@ -19,6 +19,6 @@
   "author": "Natanael Razzotto",
   "license": "ISC",
   "dependencies": {
-    "papaparse": "^5.2.0"
+    "papaparse": "^5.7.1"
   }
 }
